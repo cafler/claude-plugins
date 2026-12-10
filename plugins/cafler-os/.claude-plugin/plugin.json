@@ -1,7 +1,7 @@
 {
   "name": "cafler-os",
   "displayName": "Cafler OS",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run your Cafler OS workshop from Claude: clients, vehicles, appointments, work orders, budgets, stock, purchasing and invoices, with the same permissions you have in Cafler OS.",
   "author": { "name": "Cafler", "url": "https://cafler.com" },
   "homepage": "https://cafler.com",
