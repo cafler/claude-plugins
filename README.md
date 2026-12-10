@@ -1,0 +1,12 @@
+# Cafler plugins for Claude
+
+| Plugin | What it does |
+|--------|--------------|
+| [cafler-os](plugins/cafler-os) | Connects Claude to your Cafler OS workshop: clients, vehicles, appointments, work orders, budgets, stock, purchasing and invoices. |
+
+## Install in Claude Code
+
+```
+/plugin marketplace add cafler/claude-plugins
+/plugin install cafler-os@cafler
+```

@@ -1,0 +1,11 @@
+{
+  "name": "cafler",
+  "owner": { "name": "Cafler", "url": "https://cafler.com" },
+  "plugins": [
+    {
+      "name": "cafler-os",
+      "source": "./plugins/cafler-os",
+      "description": "Run your Cafler OS workshop from Claude: clients, vehicles, appointments, work orders, budgets, stock, purchasing and invoices."
+    }
+  ]
+}
