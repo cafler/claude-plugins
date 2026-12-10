@@ -22,4 +22,4 @@ You only see the data and tools your Cafler OS role and plan allow. Claude asks 
 
 ## Requirements
 
-An active Cafler OS account. Visit https://cafler.com to learn more.
+An active Cafler OS account. Full documentation: https://github.com/cafler/claude-plugins/blob/main/docs/cafler-os.md
